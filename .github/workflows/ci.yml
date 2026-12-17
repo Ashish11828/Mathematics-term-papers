@@ -1,0 +1,30 @@
+name: Verify Implementations
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-verify:
+    name: Build & Verify C and Python Implementations
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile C implementations
+        run: make all
+
+      - name: Run implementations
+        run: make run
+
+      - name: Verify expected outputs
+        run: make test

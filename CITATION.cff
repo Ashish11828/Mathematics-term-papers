@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Mathematics Term Papers"
+message: "If you reference these papers or implementations, please cite this repository using the metadata below."
+type: software
+authors:
+  - given-names: "Ashish"
+    family-names: "Kumar"
+repository-code: "https://github.com/Ashish11828/Mathematics-term-papers"
+license: MIT
+keywords:
+  - mathematics
+  - numerical-analysis
+  - newton-raphson
+  - binary-search-tree
+  - algorithms
+  - data-structures
+  - term-papers

@@ -1,0 +1,26 @@
+# Compiled binaries & build artifacts
+build/
+*.o
+*.out
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# LaTeX build artifacts (for future paper sources)
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.snm
+*.synctex.gz
+*.toc
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
